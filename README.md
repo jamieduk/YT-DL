@@ -1,13 +1,16 @@
-
+YT Downloader
 
 <img width="839" height="536" alt="Screenshot From 2026-12-06 17-49-58" src="https://github.com/user-attachments/assets/90097271-88c1-4de3-a860-f1e545b7a917" />
+
+https://github.com/jamieduk/YT-DL
 
 This example may need editing to suit your needs and paths!
 
 chmod +x yt-dl.py
 
-curl -fsSL https://deno.land/install.sh | sh
+"/home/$USER/Documents/Scripts/PYTHON/yt-dl/venv/bin/pip" install -U "yt-dlp[default]"
 
+curl -fsSL https://deno.land/install.sh | sh
 
 
 
@@ -77,3 +80,4 @@ cd "$START_DIR" || return 1
 Then test with 
 
 yt https://www.youtube.com/watch?v=bqwvfse7Z3A&pp=wgIGCgQQAhgB
+

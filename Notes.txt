@@ -1,9 +1,10 @@
 
 
-chmod +x /home/jay/Documents/Scripts/PYTHON/yt-dl/yt-dl.py
+chmod +x yt-dl.py
+
+"/home/$USER/Documents/Scripts/PYTHON/yt-dl/venv/bin/pip" install -U "yt-dlp[default]"
 
 curl -fsSL https://deno.land/install.sh | sh
-
 
 
 
