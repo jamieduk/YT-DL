@@ -2,7 +2,7 @@
 
 <img width="839" height="536" alt="Screenshot From 2026-12-06 17-49-58" src="https://github.com/user-attachments/assets/90097271-88c1-4de3-a860-f1e545b7a917" />
 
-Thuis example may need editing to suit your needs and paths!
+This example may need editing to suit your needs and paths!
 
 chmod +x yt-dl.py
 
